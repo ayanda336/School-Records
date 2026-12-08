@@ -1,11 +1,11 @@
 # School-Records
 
-A SQL database project for managing school records — students, subjects, marks and teachers.
+A SQL database project for managing school records — students, subjects, marks, and teachers.
 
 ## What it does
 - Stores student details and enrolments
 - Tracks subjects and marks
-- Uses SQL tables, primary keys and foreign keys
+- Uses SQL tables, primary keys, and foreign keys
 - Includes queries to view results and performance
 
 ## Files
@@ -16,9 +16,8 @@ A SQL database project for managing school records — students, subjects, marks
 - SQL
 - MySQL
 
-## How to run
-1. Open MySQL Workbench
-2. Open `SchoolRecord.sql`
-3. Run the script
+## How to run it
+1. Open `SchoolRecord.sql`
+2. Run the script
 
 ![HomePage](SchoolRecords.jpg)
