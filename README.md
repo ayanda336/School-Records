@@ -1,2 +1,2 @@
 # School-Records
-![HomePage] (School Records.jpg)
+![HomePage] (<School Records.jpg>)
